@@ -4,7 +4,7 @@ Fardin Awati · AI-assisted engineering portfolio · Private implementation
 
 AgentFlow AI helps operations teams check orders, validate invoices, analyze sales and prepare email drafts. Reviewers can inspect the evidence and approve a proposed action before it changes a sandbox record.
 
-![Python](https://img.shields.io/badge/Python-3.12-35659a) ![FastAPI](https://img.shields.io/badge/API-FastAPI-00836b) ![React](https://img.shields.io/badge/UI-React%20%2B%20TypeScript-5146dc) ![LangGraph](https://img.shields.io/badge/Agents-LangGraph-23324c) ![MCP](https://img.shields.io/badge/Tools-MCP-434966)
+![Python 3.12](badge-python.svg) ![FastAPI](badge-fastapi.svg) ![React + TypeScript](badge-react.svg) ![LangGraph](badge-langgraph.svg) ![MCP](badge-mcp.svg)
 
 ![AgentFlow operations overview](Dashboard.png)
 
@@ -54,11 +54,79 @@ The offline path uses fixed templates, nine role profiles and deterministic func
 
 All 60 scripted expectations matched. The local SQLite harness measured 121.62 ms mean and 702.35 ms nearest-rank P95 including scripted decisions. Human waiting, browser round trips and hosted inference were excluded. These figures describe one synthetic test run. Production reliability, AI quality and business savings remain unmeasured.
 
-[Builder](Builder.png) · [Analytics](Analytics.png) · [Mobile workspace](Mobile.png) · [Dark theme](Dark.png)
-
 ## Interface gallery
 
-Explore the [launch page](Landing.png), [workspace](Workspace.png), [agent profiles](Agents.png), [workflow library](Templates.png), [review queue](Approvals.png) and [impact calculator](Impact.png). The calculator shows hypothetical inputs. The dashboard shows actual sandbox activity. These views use the same underlying application.
+The calculator uses hypothetical inputs. All application screenshots show synthetic records.
+
+<details>
+<summary>Workflow builder</summary>
+
+![Workflow builder](Builder.png)
+
+</details>
+
+<details>
+<summary>Analytics</summary>
+
+![Analytics](Analytics.png)
+
+</details>
+
+<details>
+<summary>Mobile workspace</summary>
+
+![Mobile workspace](Mobile.png)
+
+</details>
+
+<details>
+<summary>Dark theme</summary>
+
+![Dark theme](Dark.png)
+
+</details>
+
+<details>
+<summary>Launch page</summary>
+
+![Launch page](Landing.png)
+
+</details>
+
+<details>
+<summary>Task workspace</summary>
+
+![Task workspace](Workspace.png)
+
+</details>
+
+<details>
+<summary>Agent profiles</summary>
+
+![Agent profiles](Agents.png)
+
+</details>
+
+<details>
+<summary>Workflow templates</summary>
+
+![Workflow templates](Templates.png)
+
+</details>
+
+<details>
+<summary>Approval queue</summary>
+
+![Approval queue](Approvals.png)
+
+</details>
+
+<details>
+<summary>Impact calculator</summary>
+
+![Impact calculator](Impact.png)
+
+</details>
 
 ## Availability
 

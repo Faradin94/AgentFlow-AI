@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="34" viewBox="0 0 103 34" role="img" aria-label="FastAPI">
+  <title>FastAPI</title>
+  <defs><linearGradient id="surface" x2="0" y2="1"><stop stop-color="#27334e"/><stop offset="1" stop-color="#11172b"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="102" height="33" rx="10" fill="url(#surface)" stroke="#475571"/>
+  <g transform="translate(10 7)" color="#51e5c3" stroke="#51e5c3" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="#51e5c3" stroke="none" d="M12 0 2 12h7l-1 8L18 8h-7Z"/></g>
+  <text x="38" y="22" fill="#f9fbff" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="13">FastAPI</text>
+</svg>
